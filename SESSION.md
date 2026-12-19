@@ -25,3 +25,4 @@ Built 2026-12-19 in one agent session plus one blind-judging subagent session.
    and thumbnail size.
 6. main.py copies the shipped entry.png to /output/entry.png
    (or $MAKEFUN_OUTPUT_DIR), standard library only.
+7. Editor revision pass (2026-12-19): tightened the thumbnail-beats contrast note in README.md; no facts, badges, links, or image changed.
